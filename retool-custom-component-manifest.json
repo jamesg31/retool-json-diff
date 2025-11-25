@@ -1,0 +1,26 @@
+{
+  "customComponentSupportVersion": "2",
+  "components": {
+    "JSONDiffViewer": {
+      "name": "JSON Diff Viewer",
+      "model": [
+        {
+          "name": "before",
+          "type": "object"
+        },
+        {
+          "name": "after",
+          "type": "object"
+        },
+        {
+          "name": "hideUnchangedLines",
+          "initialValue": true,
+          "type": "boolean"
+        }
+      ],
+      "events": [],
+      "defaultHeight": 5,
+      "defaultWidth": 2
+    }
+  }
+}
